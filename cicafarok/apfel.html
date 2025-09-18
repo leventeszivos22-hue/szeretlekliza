@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>1 Hónap</title>
+</head>
+<body>
+    <h1 style="text-align: center; font-family: 'Verdana', monospace;">
+  1 hónapos ajándék
+</h1>
+    <hr>
+    <p style="text-align: center; font-family: 'Arial', monospace; font-size: 22px;">Kedves Liza! ezzel a videóval szeretném megköszönni azt hogy már 1 hónapja boldogítjuk egymás minden napjait, sajnálom hogy semmi tárgyat nem tudok adni ezen alkalomra de remélem megelégszel ezzel❤️ </p>
+    <hr>
+    <div style="text-align: center; margin-top: 50px;">
+        <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/jJkKottr9bE?si=kvGS5RmCmf2t4dtL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        
+    </div>
+
+      <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ffe6eb, #fff0f5);
+      overflow: hidden;
+    }
+
+    /* Szívek stílusa */
+    .heart {
+      position: fixed;
+      top: -10px;
+      font-size: 24px;
+      color: #ff4d6d;
+      animation: fall linear forwards;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerText = "❤";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 15 + "px";
+      heart.style.animationDuration = Math.random() * 3 + 3 + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }
+
+    setInterval(createHeart, 500);
+  </script>
+
+</body>
+</html>
